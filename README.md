@@ -33,10 +33,10 @@ I build cross-platform mobile applications and full-stack services, with profess
 
 ## AI portfolio focus
 
-The following are project directions I am developing and studying. Public implementation links will be added as repositories become available.
+These AI-assisted portfolio prototypes are under active development. Their READMEs describe implemented features, local setup and remaining production work.
 
-- **CortexAI:** Multi-agent RAG, retrieval with vector search, orchestration and caching.
-- **AgentFlow:** Configurable agent workflows, tool calling with MCP and OAuth-based integrations.
+- **[CortexAI](projects/cortexai):** Python/FastAPI document retrieval, LangGraph orchestration, citation checks, optional LLM, Qdrant and Redis.
+- **[AgentFlow](projects/agentflow):** React/Redux dashboard, Express API, LangGraph planning, approval-gated local MCP tools and optional MongoDB persistence. Real third-party OAuth integrations are still on the roadmap.
 
 ## Professional focus
 
