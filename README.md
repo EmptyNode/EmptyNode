@@ -35,8 +35,8 @@ I build cross-platform mobile applications and full-stack services, with profess
 
 These AI-assisted portfolio prototypes are under active development. Their READMEs describe implemented features, local setup and remaining production work.
 
-- **[CortexAI](projects/cortexai):** Python/FastAPI document retrieval, LangGraph orchestration, citation checks, optional LLM, Qdrant and Redis.
-- **[AgentFlow](projects/agentflow):** React/Redux dashboard, Express API, LangGraph planning, approval-gated local MCP tools and optional MongoDB persistence. Real third-party OAuth integrations are still on the roadmap.
+- **[CortexAI](https://github.com/EmptyNode/cortex-ai):** Python/FastAPI document retrieval, LangGraph orchestration, citation checks, optional LLM, Qdrant and Redis.
+- **[AgentFlow](https://github.com/EmptyNode/agentflow):** React/Redux dashboard, Express API, LangGraph planning, approval-gated local MCP tools and optional MongoDB persistence. Real third-party OAuth integrations are still on the roadmap.
 
 ## Professional focus
 
